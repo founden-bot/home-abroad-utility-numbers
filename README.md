@@ -11,6 +11,8 @@ This open dataset contains **188 verified international-dialable phone numbers a
 - **Nederlands (Dutch):** [Tweede huis in het buitenland: loodgieter, energiebedrijf of gemeente bellen](https://internationalcall.co/nl/tweede-huis-buitenland)
 - **Français (French):** [Maison à l'étranger ou bien en France : appeler plombier, syndic, EDF ou mairie](https://internationalcall.co/fr/maison-a-letranger)
 - **Español (Spanish):** [Casa en otro país: llamar al fontanero, compañía de luz, agua o ayuntamiento](https://internationalcall.co/es/casa-en-el-extranjero)
+- **Italiano (Italian):** [Casa in Italia o all'estero: chiamare idraulico, amministratore, Enel o Comune](https://internationalcall.co/it/casa-all-estero)
+- **Português (Portuguese):** [Casa em Portugal ou no estrangeiro: ligar a canalizador, luz, água ou câmara](https://internationalcall.co/pt/casa-no-exterior)
 
 On [InternationalCall.co](https://internationalcall.co/call/home-abroad), callers outside the United States can dial ordinary landlines in Spain, France, Italy, Portugal, Greece, Germany, the Netherlands, the UK, and the US directly in a browser (with optional real-time two-way voice translation when calling local plumbers, caretakers, or town halls) on prepaid credit from $5 with no subscription.
 
